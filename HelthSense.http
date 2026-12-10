@@ -1,0 +1,6 @@
+@HelthSense_HostAddress = http://localhost:5183
+
+GET {{HelthSense_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
